@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/logo.png" alt="Adanos Engine logo" width="200"></p>
+
 # Adanos Engine for Gothic 3
 
 [![Latest release](https://img.shields.io/github/v/release/RealBercik/Adanos-Engine-for-Gothic-3?label=download)](https://github.com/RealBercik/Adanos-Engine-for-Gothic-3/releases/latest)
