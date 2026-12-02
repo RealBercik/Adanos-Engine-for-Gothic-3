@@ -39,8 +39,7 @@ body:
       options:
         - Windows 11
         - Windows 10
-        - Steam Deck (Proton)
-        - Other Linux (Proton or Wine)
+        - Other (say which under What happened)
     validations:
       required: true
   - type: input

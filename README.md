@@ -4,7 +4,7 @@
 
 [![Latest release](https://img.shields.io/github/v/release/RealBercik/Adanos-Engine-for-Gothic-3?label=download)](https://github.com/RealBercik/Adanos-Engine-for-Gothic-3/releases/latest)
 [![Nexus Mods](https://img.shields.io/badge/Nexus%20Mods-Adanos-d98f40)](https://www.nexusmods.com/gothic3/mods/120)
-![Platform: Windows x64 and Steam Deck](https://img.shields.io/badge/platform-Windows%20x64%20%7C%20Steam%20Deck-0078d4)
+![Platform: Windows x64](https://img.shields.io/badge/platform-Windows%20x64-0078d4)
 ![Direct3D 12](https://img.shields.io/badge/graphics-Direct3D%2012-107c10)
 
 ![A lighthouse at dusk](docs/screenshots/lighthouse-dusk.jpg)
@@ -39,7 +39,7 @@ private.
 
 **You need:**
 
-- Windows 10 or 11, 64-bit, or a Steam Deck (through Proton).
+- Windows 10 or 11, 64-bit.
 - A Direct3D 12 graphics card (feature level 11_0 at least, 12_0 preferred). Ray tracing needs
   DXR tier 1.1.
 - 16 GB of RAM, because the whole world stays loaded.
@@ -59,8 +59,6 @@ private.
    - **NVIDIA DLSS** and **Intel XeSS** upscaling. Pick them afterwards in Options > Display.
 4. Run `adanos.exe`. It finds Gothic 3 by itself (Steam, GOG, or the folder you extracted it
    into) and asks for the game's folder if it cannot. Choose the game's root folder.
-
-**On a Steam Deck:** add `adanos.exe` to Steam as a non-Steam game and run it with Proton.
 
 **Updating:** extract the new version over the old one, or into a new folder. Settings and saves
 are kept in `Documents\Adanos`, not in the game folder.
@@ -105,7 +103,7 @@ Please include:
 - **The log**, `%LOCALAPPDATA%\Adanos\Logs\viewer.log` (paste `%LOCALAPPDATA%\Adanos\Logs` into
   the Explorer address bar to open the folder).
 - **The crash dump**, if there is one: `crash-<date>-<time>.dmp`, next to the log.
-- **Your graphics card and driver**, and Windows or Steam Deck.
+- **Your graphics card and driver**, and your Windows version.
 - **What you did and what you saw**, ideally with a screenshot (F12) and a save (F5).
 
 The reference is Gothic 3 with Community Patch 1.75.14 and Alternative Balancing disabled: where
