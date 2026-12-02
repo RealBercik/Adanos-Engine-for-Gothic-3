@@ -5,6 +5,38 @@ What changed in each version of Adanos Engine for Gothic 3, newest first. Downlo
 [Nexus Mods](https://www.nexusmods.com/gothic3/mods/120). Versions before 1.0.0 were private test
 builds.
 
+## 1.0.4 (2026-12-02)
+
+### Quests
+
+- In Cape Dun, Urkrass talks about Wenzel's belongings, so the fire mage cup can be bought from him. Other conversations that ask what an NPC carries work the same way.
+- Harek no longer walks to Gamal's tent on his own as soon as the quest starts; he joins the hero through his own conversation, as in the original.
+
+### Items
+
+- Armours that share a body show their own texture: rebel armour no longer looks like the orc mercenary armour, nor light rebel armour like the leather garb.
+
+### Combat
+
+- The bowstring creaks as the hero or an archer draws a bow.
+
+### NPCs
+
+- Arena fighters run to the arena instead of walking.
+
+### Interface
+
+- A locked perk shows what learning it requires (attributes and the perk before it), as in the original.
+- Quest rewards that raise an attribute show the hero's new total; lessons and gifts of hit points, stamina and mana show the new maximum.
+
+### Graphics
+
+- Vengard no longer turns blue with the light probes or ray-traced lighting on.
+
+### Mods
+
+- Hero head mods made with the modkit load instead of stopping a new game.
+
 ## 1.0.3 (2026-12-02)
 
 ### World
