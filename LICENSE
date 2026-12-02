@@ -1,0 +1,37 @@
+Adanos Engine for Gothic 3 licence
+
+Adanos Engine software copyright (c) 2026 Albert Bielecki. All rights reserved.
+
+Adanos Engine is free to download and play. By installing or running it you agree to these terms.
+
+1. Use. You may install and run Adanos for your own personal, non-commercial use, together with
+   a legally obtained copy of Gothic 3.
+
+2. Sharing. You may not redistribute, re-upload or mirror Adanos, in whole or in part, on any
+   site or service without the author's written permission. Link to the official download page
+   instead.
+
+3. Changes. You may not modify Adanos's files or distribute modified versions of them.
+
+4. No sale. You may not sell Adanos, charge for access to it, or bundle it with anything that is
+   sold.
+
+5. Third-party components. The libraries included with Adanos keep their own licences, which are
+   in the *.license.txt files beside adanos.exe and listed in THIRD_PARTY_NOTICES.txt. The Visual
+   C++ runtime files msvcp140.dll, vcruntime140.dll and vcruntime140_1.dll are Microsoft's Visual
+   C++ redistributable, included under Microsoft's own terms. Components that
+   Install-Extras.cmd downloads (NVIDIA DLSS and Reflex, Intel XeSS, FFmpeg) come from their
+   makers under their makers' terms and are not covered by this licence.
+
+6. No warranty. Adanos is provided "as is", without warranty of any kind. To the extent the law
+   allows, the author is not liable for any damage or loss arising from its use.
+
+7. Not official. Adanos is an unofficial fan project. It is not affiliated with or endorsed by
+   Piranha Bytes, THQ Nordic or any other rights holder. Gothic and Gothic 3 are trademarks of
+   their respective owners. Adanos contains none of the original game's files; you need your own
+   copy of the game.
+
+8. Source code. The Adanos source code is private. This licence grants no rights to it.
+
+9. Ending. This licence ends automatically if you break its terms; you must then delete your
+   copies of Adanos.

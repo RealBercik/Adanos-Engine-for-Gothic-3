@@ -1,0 +1,65 @@
+name: Bug report
+description: Something in Adanos crashes, looks wrong or behaves differently from Gothic 3.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. The reference is Gothic 3 with Community Patch 1.75.14 and
+        Alternative Balancing disabled: where Adanos behaves differently from that game, it is a bug.
+
+        The log is `%LOCALAPPDATA%\Adanos\Logs\viewer.log`. Paste `%LOCALAPPDATA%\Adanos\Logs`
+        into the Explorer address bar to open its folder; a crash leaves a `.dmp` file there too.
+  - type: input
+    id: version
+    attributes:
+      label: Adanos version
+      description: Shown in the bottom-right corner of the main menu, for example "1.0.3 (6fe5e810)".
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: What you did, what you saw, and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How to make it happen again
+      description: The steps, where in the world it was, and whether it happens every time.
+      placeholder: |
+        1. Load a save near ...
+        2. ...
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options:
+        - Windows 11
+        - Windows 10
+        - Steam Deck (Proton)
+        - Other Linux (Proton or Wine)
+    validations:
+      required: true
+  - type: input
+    id: gpu
+    attributes:
+      label: Graphics card and driver version
+      placeholder: e.g. AMD Radeon RX 9070 XT, Adrenalin 26.11.1
+    validations:
+      required: true
+  - type: input
+    id: game
+    attributes:
+      label: Gothic 3 copy and mods
+      description: Steam, GOG or boxed; Community Patch version; any .mod files in the game's Data folder.
+      placeholder: e.g. Steam, Community Patch 1.75.14, no mods
+  - type: textarea
+    id: files
+    attributes:
+      label: Log, crash dump and screenshots
+      description: Drag viewer.log here (and the .dmp file if there is one; zip it first, GitHub does not take .dmp files). Screenshots (F12) and a save (F5) help too.
+    validations:
+      required: true

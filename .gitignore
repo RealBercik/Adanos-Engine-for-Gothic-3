@@ -1,0 +1,4 @@
+# Release archives go on the Releases page, never into the repository.
+*.7z
+*.zip
+*.dmp

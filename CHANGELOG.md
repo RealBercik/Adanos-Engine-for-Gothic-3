@@ -1,0 +1,94 @@
+# Changelog
+
+What changed in each version of Adanos Engine for Gothic 3, newest first. Downloads are on the
+[Releases](https://github.com/RealBercik/Adanos-Engine-for-Gothic-3/releases) page and on
+[Nexus Mods](https://www.nexusmods.com/gothic3/mods/120). Versions before 1.0.0 were private test
+builds.
+
+## 1.0.3 (2026-12-02)
+
+### World
+
+- The low evening sun no longer shines through rocks and cliffs: they cast their shadows from every side, and the near shadows stay sharp until the sun has set.
+
+### Installation
+
+- The download is now a .7z archive, about half the size of the old zip. Windows 11 opens it by itself; on Windows 10 use [7-Zip](https://www.7-zip.org).
+
+## 1.0.2 (2026-12-02)
+
+### Combat
+
+- Creature attacks poison, disease, burn and freeze as in the original: bloodflies, swamp lurkers and the scorpion king poison; zombies, rippers and varans spread disease; fire varans and fire golems burn; ice golems freeze. The hero's own animal forms bite the same way, and creatures' blows do it to other NPCs too.
+- A second one-handed weapon goes into the left hand only with the dual-wield perk; without it, the new weapon replaces the one on the back.
+
+### World
+
+- The sun is up from 06:00 to 22:00, as in the original, so nights are shorter.
+
+### NPCs
+
+- Sleepers woken on a sloping mat or bed stand up straight instead of leaning.
+
+### Play
+
+- With a torch in hand, the hero can pick things up, open chests and loot bodies without putting the torch away.
+
+## 1.0.1 (2026-12-01)
+
+- The loading screen shows Adanos's own pictures of the world in its picture frame: four of fourteen, picked at random each time, a new one at every quarter of the bar.
+
+## 1.0.0 (2026-12-01)
+
+The first public release.
+
+### The ending
+
+- The holy fire in Innos's temple can be used, so the fire mage cups can be blessed.
+- The epilogue pauses the game and quiets the world while its pictures show; after the credits the game returns to the main menu instead of closing.
+- The credits open with two pages of Adanos's own before the original's credits videos, fading in and out and fitting any screen.
+- Xardas fights back when the hero attacks him, and so do the hero's allies (Gorn, Diego, Milten, Lee and the rest) when struck twice. Xardas dies rather than being knocked out, as in the original.
+
+### Combat
+
+- Arrows and spells hit the animated body, not just an invisible capsule: a leaping wolf, a lizard's tail and legs can all be hit.
+- When a held block runs out (it lasts 2.5 s with the Community Patch A.I., as in the original), the hero visibly lowers his guard, so a hit after that no longer looks like it went through the block.
+- Packs keep their places around the hero: no longer does a fresh attacker step in every time one is pushed back.
+- The hero recovers from a stagger as quickly as in the original.
+- NPCs hit from the front stagger back facing their attacker instead of turning away.
+- A deadly fall slams the body down, and bodies killed mid-move keep their momentum.
+- A beaten duel opponent (Topork) still talks to the hero and gives the reward.
+- Two blades drawn together make one sound.
+
+### NPCs and followers
+
+- Followers get past a character standing in their way.
+- Struck while seated or in bed, NPCs get up properly and fight armed.
+- Follower names show in blue only while they follow the hero.
+
+### Play
+
+- The hero walks to a chest every time it is clicked.
+- Lock picking sounds and the "Lockpick used" message wait until the hero kneels.
+- Gold in a body or chest is a tile in the loot list.
+- The hero stops gesturing when a conversation ends, and the HUD stays hidden for the whole conversation.
+- Save titles count within the current playthrough.
+- Picked-up weapons no longer move the one the hero carries; a dropped shield gets its quick slot back.
+- The Kap Dun lighthouse stairs can be climbed by NPCs and followers.
+- The hero's own lunges cross small steps and logs instead of stopping.
+- Teleport stones' clouds and glow last until the teleport happens.
+
+### Menus and display
+
+- The main menu shows "Adanos Engine", the version and the engine's icon in its bottom-right corner.
+- Game messages wait while the Esc menu is open; "Game Saved" shows once it closes.
+- The mouse pointer stays captured after Alt+Tab in fullscreen.
+- Torch shadows fade out on Ultra instead of vanishing, and sitting down or getting up never flashes a frame.
+- Sharper near shadows.
+
+### Crashes and installation
+
+- The crash dialog says plainly when Windows ran out of memory.
+- Every download includes the Visual C++ runtime, so AMD FSR works on a fresh Windows.
+- The download carries a short list of third-party licences (THIRD_PARTY_NOTICES.txt).
+- Adanos is now closed-source freeware: see [LICENSE](LICENSE), also in the download.
