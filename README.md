@@ -1,7 +1,5 @@
 # Adanos Engine for Gothic 3
 
-**A native 64-bit engine for Gothic 3. It runs the original game's world and gameplay on Direct3D 12.**
-
 [![Latest release](https://img.shields.io/github/v/release/RealBercik/Adanos-Engine-for-Gothic-3?label=download)](https://github.com/RealBercik/Adanos-Engine-for-Gothic-3/releases/latest)
 [![Nexus Mods](https://img.shields.io/badge/Nexus%20Mods-Adanos-d98f40)](https://www.nexusmods.com/gothic3/mods/120)
 ![Platform: Windows x64](https://img.shields.io/badge/platform-Windows%20x64-0078d4)
@@ -9,65 +7,116 @@
 
 ![A lighthouse at dusk](docs/screenshots/lighthouse-dusk.jpg)
 
-Adanos is a from-scratch reimplementation of the engine behind *Gothic 3* (Piranha Bytes, 2006).
-It reads the files of your installed copy of the game (its world, characters, animations,
-dialogues, quests and saves) and runs them on a modern renderer and simulation. No original DLL
-is loaded and no original file is included: you need your own copy of Gothic 3.
+Adanos is a native 64-bit engine for Gothic 3, built from the ground up on Direct3D 12. It reads
+your existing copy of the game to run the original world, quests and gameplay from start to
+finish. It does not load the original DLLs or ship with any game assets.
 
-The goal is the original game, faithfully reproduced on modern hardware: the same world, rules and
-look. Where exact parity would only reproduce the limits of a 2006 engine, Adanos uses a modern
-equivalent instead.
+The goal is the original game, faithfully reproduced on modern systems: the same world, rules and
+feel. Achieving that is a balancing act, hence the name. Where exact parity would only reproduce
+the technical limits of a 2006 engine, Adanos replaces them with modern equivalents.
 
-Gothic 3 is playable from start to finish. Data mods (`.mod` archives) load as in the original;
-script mods (`Script_*.dll`) do not run.
+This is not a renderer wrapper like the fantastic DX11 projects for Gothic 1 and 2, where the game
+logic still runs on the original code. By completely replacing the original Genome engine,
+Adanos drops its legacy limitations entirely.
+
+As this is the first public release, please [report](#reporting-a-bug) any bugs, missing content
+or unexpected behaviour.
 
 This repository holds the releases, the changelog and bug reports. The engine's source code is
 private.
 
 ## Contents
 
-- [Download and play](#download-and-play)
+- [Main features](#main-features)
+- [Screenshots](#screenshots)
+- [Installation](#installation)
 - [Controls and settings](#controls-and-settings)
+- [Mods](#mods)
 - [Troubleshooting](#troubleshooting)
 - [Reporting a bug](#reporting-a-bug)
-- [Features](#features)
-- [Screenshots](#screenshots)
-- [Credits](#credits)
+- [Shout-outs](#shout-outs)
 - [Licence and legal](#licence-and-legal)
 
-## Download and play
+## Main features
 
-**You need:**
+- A fully native, GPU-driven modern DX12 renderer built specifically for Gothic 3.
+- Modern lighting, weather, water, shadows and global illumination, with optional ray tracing.
+- Overhauled performance, with smooth, stable frame pacing.
+- The whole world in one space, with no loading screens between regions.
+- Original gameplay: NPC routines, combat, magic, dialogue with lip sync, quests, trade and
+  crafting.
+- A livelier world: mills turn, banners sway in the wind, and NPCs look at you and blink.
+- Vastly improved NPC navigation, including followers.
+- A huge number of new or improved effects, bug fixes and quality-of-life updates.
+- The latest FSR (with frame generation), DLSS (with frame generation), XeSS and HDR10 support.
+- Modern monitor resolution and aspect ratio support, including 21:9 ultra-wide.
+- Quick save, quick load and autosaves, and an in-game importer for original saves.
+- Support for all original languages, including mixing audio and text languages.
+- Basic support for controllers (experimental for now).
+- And much more! The [changelog](CHANGELOG.md) lists what each version changed.
 
+## Screenshots
+
+<table>
+  <tr>
+    <td><img src="docs/screenshots/forest-path.jpg" alt="The hero on a forest path at sunrise"></td>
+    <td><img src="docs/screenshots/stone-bridge.jpg" alt="A stone bridge below a waterfall and a ruined fort"></td>
+  </tr>
+  <tr>
+    <td><img src="docs/screenshots/lake-village.jpg" alt="A lakeside village under willows"></td>
+    <td><img src="docs/screenshots/coastal-town.jpg" alt="A walled town on the coast, with chimney smoke"></td>
+  </tr>
+  <tr>
+    <td><img src="docs/screenshots/palm-beach.jpg" alt="A sandy beach between palm trees"></td>
+    <td><img src="docs/screenshots/desert-town.jpg" alt="A desert town in the evening"></td>
+  </tr>
+  <tr>
+    <td><img src="docs/screenshots/desert-palms.jpg" alt="Palms on the dunes against a low sun"></td>
+    <td><img src="docs/screenshots/highlands.jpg" alt="Green highlands above the sea"></td>
+  </tr>
+  <tr>
+    <td><img src="docs/screenshots/cave.jpg" alt="The hero in a green-lit cave"></td>
+    <td><img src="docs/screenshots/lava-cave.jpg" alt="A cave of glowing lava"></td>
+  </tr>
+  <tr>
+    <td><img src="docs/screenshots/stone-hall.jpg" alt="A torch-lit stone hall in a cave"></td>
+    <td><img src="docs/screenshots/arena-gate.jpg" alt="An orc in a stone gateway"></td>
+  </tr>
+</table>
+
+## Installation
+
+**Requirements:**
+
+- Gothic 3 (Steam, GOG or boxed), updated to **Community Patch 1.75.14**.
 - Windows 10 or 11, 64-bit.
-- A Direct3D 12 graphics card (feature level 11_0 at least, 12_0 preferred). Ray tracing needs
-  DXR tier 1.1.
-- 16 GB of RAM, because the whole world stays loaded.
-- Gothic 3 (Steam, GOG or a boxed copy), updated to **Community Patch 1.75.14**.
+- A DX12 graphics card (DXR 1.1 for ray tracing).
+- 16 GB of RAM.
 
-**To play:**
+**To install:**
 
-1. Download `Adanos-<version>-<commit>.7z` from the
+1. Install Gothic 3 with Community Patch 1.75.14.
+2. Download `Adanos-<version>-<commit>.7z` from the
    [latest release](https://github.com/RealBercik/Adanos-Engine-for-Gothic-3/releases/latest) or
-   from [Nexus Mods](https://www.nexusmods.com/gothic3/mods/120). Both carry the same file.
-2. Extract it anywhere, for example to your desktop. Windows 11 opens `.7z` files itself; on
-   Windows 10 use [7-Zip](https://www.7-zip.org).
-3. Optional, but recommended: double-click `Install-Extras.cmd`. It downloads what the archive
-   may not include, asking about each one:
-   - **FFmpeg**, which plays the original's videos (logos, intro, credits). Without it the videos
-     are skipped.
-   - **NVIDIA DLSS** and **Intel XeSS** upscaling. Pick them afterwards in Options > Display.
-4. Run `adanos.exe`. It finds Gothic 3 by itself (Steam, GOG, or the folder you extracted it
-   into) and asks for the game's folder if it cannot. Choose the game's root folder.
+   from [Nexus Mods](https://www.nexusmods.com/gothic3/mods/120) (both carry the same file), and
+   extract it anywhere on your machine. Windows 11 opens `.7z` files itself; on Windows 10 use
+   [7-Zip](https://www.7-zip.org).
+3. Run `Install-Extras.cmd` to add FFmpeg for the game's videos (without it, they will not play)
+   and NVIDIA DLSS and Intel XeSS. These are proprietary files that I cannot distribute. The
+   script asks which ones you want to download; I recommend all of them.
+4. Run `adanos.exe`. It finds your Gothic 3 install (Steam, GOG or boxed) by itself, and asks for
+   the folder if it can't. Please choose the game's root folder.
+5. Enjoy!
 
 **Updating:** extract the new version over the old one, or into a new folder. Settings and saves
-are kept in `Documents\Adanos`, not in the game folder.
+are kept in `Documents\Adanos`, not in the Adanos folder.
 
 ## Controls and settings
 
 The original Gothic 3 controls apply. Options > Controls rebinds them and sets the camera style
-and the controller. F5 quick saves, F9 quick loads, and Esc opens the game menu. Graphics
-presets, upscaling, ray tracing and HDR are on the in-game Options pages.
+and the controller. F5 quick saves, F9 quick loads, F12 takes a screenshot, and Esc opens the game
+menu. Graphics presets, upscaling, ray tracing and HDR are on the in-game Options pages, and
+autosaves are under Options > Game.
 
 The Community Patch's **Alternative Balancing** is chosen on the title menu before a new game, as
 in the original.
@@ -78,6 +127,17 @@ and the original's cheat console. Type "marvin" in the game to turn it on or off
 `help` lists its commands.
 
 `adanos.exe --help` lists the command-line options.
+
+## Mods
+
+Mod support remains experimental, and I will be looking for community feedback on how we can best
+support mods. Nothing is off the table, but I want to get the core experience right before I move
+on to mods. I have a few ideas in mind, and anything is possible.
+
+- **Data mods** (`.mod` archives) should load as in the original, but none has been fully tested
+  yet.
+- **Script mods** (`Script_*.dll`) do not work, because Adanos replaces the original Genome engine
+  completely.
 
 ## Troubleshooting
 
@@ -109,103 +169,34 @@ Please include:
 The reference is Gothic 3 with Community Patch 1.75.14 and Alternative Balancing disabled: where
 Adanos behaves differently from that game, it is a bug.
 
-## Features
+## Shout-outs
 
-**World and rendering**
-
-- **The whole map in one space:** Myrtana, Nordmar and Varant together, with about 169,000
-  objects and over a million grass placements, and no loading screens between regions. The map
-  loads once, in about 10 seconds; loading a save updates it in place.
-- **A GPU-driven Direct3D 12 renderer** that keeps the original's distance and small-object
-  culling rules.
-- **Original materials:** Gothic 3's material graphs translated to modern shaders, compiled on all
-  cores before the title menu and cached.
-- **SpeedTree vegetation** read from the original data.
-- **Lighting and atmosphere:** the original sky, sun and moon; automatic exposure; stable shadows;
-  volumetric clouds and light shafts; ambient occlusion, screen-space global illumination, bloom,
-  depth of field and the original colour grading. Characters, doors and chests cast shadows from
-  nearby torches and candles.
-- **Weather:** the original weather drives rain, snow, storms, fog and haze. Rain wets exposed
-  surfaces and gathers in puddles; roofs give shelter.
-- **Water:** reflections and refraction, sun glint, shore foam, rain ripples and colour that
-  deepens with depth.
-- **A world that moves:** windmills and water wheels turn, banners sway, hanging lamps swing, and
-  trees and grass move in the wind.
-- **Characters:** skin and hair shading, soft shadows, shadows from a held torch. Characters look
-  at whoever they talk to, and blink.
-- **Optional ray tracing:** shadows, global illumination, reflections and ambient occlusion, plus
-  an experimental path-tracing mode.
-- **Image quality and display:** AMD FSR (with optional frame generation), Intel XeSS and NVIDIA
-  DLSS, or the built-in TAA; optional HDR10 output.
-
-**Gameplay**
-
-- **The hero:** the original controls and movement, in first or third person.
-- **NPCs:** thousands follow their daily routines, perceive the hero, react to crimes, call for
-  help and find their way around each other.
-- **Combat:** combos, power attacks, parries, ranged weapons, sneak attacks, knock-downs, the
-  original hit effects and ragdolls.
-- **Magic:** every hero spell, including summons, transformations and Time Bubble.
-- **Dialogue and quests:** the original dialogues with voices and lip sync, the quest log, arena
-  fights, town uprisings and the endings.
-- **World systems:** reputation and crimes; trade at the original prices; teachers, perks and
-  shrines; smithing, cooking and alchemy; chests, locks and keys.
-- **Interface:** the HUD, menus and title screen drawn from the game's own interface files, scaled
-  for high resolutions.
-- **Saves:** quick save and quick load, autosaves (Options > Game), and an importer for original
-  Gothic 3 saves.
-- **Audio:** situation music, ambient, animation, weather and water sound. Text and voice
-  language follow the game's own settings.
-
-**Modern engine**
-
-- A native 64-bit process with no 32-bit memory limits.
-- Gameplay runs on its own fixed 60 Hz thread; rendering interpolates between its steps.
-- Loading, shader compilation and uploads are spread across all CPU cores.
-
-## Screenshots
-
-<table>
-  <tr>
-    <td><img src="docs/screenshots/forest-path.jpg" alt="The hero on a forest path at sunrise"></td>
-    <td><img src="docs/screenshots/stone-bridge.jpg" alt="A stone bridge below a waterfall and a ruined fort"></td>
-  </tr>
-  <tr>
-    <td><img src="docs/screenshots/lake-village.jpg" alt="A lakeside village under willows"></td>
-    <td><img src="docs/screenshots/coastal-town.jpg" alt="A walled town on the coast, with chimney smoke"></td>
-  </tr>
-  <tr>
-    <td><img src="docs/screenshots/palm-beach.jpg" alt="A sandy beach between palm trees"></td>
-    <td><img src="docs/screenshots/desert-town.jpg" alt="A desert town in the evening"></td>
-  </tr>
-  <tr>
-    <td><img src="docs/screenshots/desert-palms.jpg" alt="Palms on the dunes against a low sun"></td>
-    <td><img src="docs/screenshots/highlands.jpg" alt="Green highlands above the sea"></td>
-  </tr>
-  <tr>
-    <td><img src="docs/screenshots/cave.jpg" alt="The hero in a green-lit cave"></td>
-    <td><img src="docs/screenshots/lava-cave.jpg" alt="A cave of glowing lava"></td>
-  </tr>
-  <tr>
-    <td><img src="docs/screenshots/stone-hall.jpg" alt="A torch-lit stone hall in a cave"></td>
-    <td><img src="docs/screenshots/arena-gate.jpg" alt="An orc in a stone gateway"></td>
-  </tr>
-</table>
-
-## Credits
-
-- **Piranha Bytes**, for Gothic 3, and **THQ Nordic**, who own it today.
+- **THQ Nordic**, for Gothic 3, which they own today.
+- **Piranha Bytes**, for the Gothic series and their underappreciated work on the Genome engine.
 - The **Community Patch team**, whose 1.75 is the version Adanos reproduces.
-- The authors of **[g3dit](https://github.com/georgeto/g3dit)**,
-  **[Rimy3D](https://github.com/baltram/rmtools)** and
-  **[G3Archive](https://github.com/gekonnn/G3Archive)**, whose tools documented the file formats.
-- The libraries Adanos is built with, among them [Jolt Physics](https://github.com/jrouwe/JoltPhysics),
-  [Recast & Detour](https://github.com/recastnavigation/recastnavigation),
-  [miniaudio](https://github.com/mackron/miniaudio), [SDL](https://github.com/libsdl-org/SDL),
-  [meshoptimizer](https://github.com/zeux/meshoptimizer), [zlib](https://github.com/madler/zlib),
-  AMD [FidelityFX](https://github.com/GPUOpen-LibrariesAndSDKs/FidelityFX-SDK) and NVIDIA
-  [Streamline](https://github.com/NVIDIA-RTX/Streamline). Their licences are in
-  `THIRD_PARTY_NOTICES.txt` and the `*.license.txt` files in the download.
+- **[g3dit](https://github.com/georgeto/g3dit)** (georgeto),
+  **[Rimy3D](https://github.com/baltram/rmtools)** (baltram) and
+  **[G3Archive](https://github.com/gekonnn/G3Archive)** (gekonnn), whose tools documented the file
+  formats.
+- **[Jolt Physics](https://github.com/jrouwe/JoltPhysics)** (Jorrit Rouwe), for collision,
+  movement and ragdolls.
+- **[Recast & Detour](https://github.com/recastnavigation/recastnavigation)** (Mikko Mononen), for
+  NPC navigation.
+- **[meshoptimizer](https://github.com/zeux/meshoptimizer)** (Arseny Kapoulkine),
+  **[SDL3](https://github.com/libsdl-org/SDL)** for controllers,
+  **[miniaudio](https://github.com/mackron/miniaudio)** and
+  **[stb_vorbis](https://github.com/nothings/stb)** for audio, and
+  **[zlib](https://github.com/madler/zlib)**.
+- **AMD FSR**, **NVIDIA DLSS/Streamline**, **Intel XeSS**, **FFmpeg** and Microsoft's **DirectX
+  Shader Compiler**.
+- **LLVM-MinGW**, **CMake**, **Ninja** and **Ghidra**, which helped build the engine and trace the
+  original behaviour.
+- **Claude** and **Codex**, without which projects of this scope and scale would not be possible!
+- Friends who gave their time to help test this huge project!
+- Finally, my fiancée, for her patience and the long nights I have spent on this project!
+
+The licences of the libraries in the download are in `THIRD_PARTY_NOTICES.txt` and the
+`*.license.txt` files beside `adanos.exe`.
 
 ## Licence and legal
 
@@ -218,3 +209,10 @@ Adanos is an unofficial fan project. It is not affiliated with or endorsed by Pi
 THQ Nordic or any other rights holder. *Gothic* and *Gothic 3* are trademarks of their respective
 owners. Neither this repository nor the download contains any of the original game's files; you
 need a legally obtained copy of Gothic 3.
+
+---
+
+Bringing this project to life for our community has been an incredible journey. I hope you enjoy
+playing it just as much as I enjoyed building it! — RealBercik
+
+*"One thing is certain: everything will be fine."*
