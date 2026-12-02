@@ -22,8 +22,7 @@ Adanos drops its legacy limitations entirely.
 As this is the first public release, please [report](#reporting-a-bug) any bugs, missing content
 or unexpected behaviour.
 
-This repository holds the releases, the changelog and bug reports. The engine's source code is
-private.
+This repository holds the releases, the changelog and bug reports.
 
 ## Contents
 
@@ -42,7 +41,6 @@ private.
 - A fully native, GPU-driven modern DX12 renderer built specifically for Gothic 3.
 - Modern lighting, weather, water, shadows and global illumination, with optional ray tracing.
 - Overhauled performance, with smooth, stable frame pacing.
-- The whole world in one space, with no loading screens between regions.
 - Original gameplay: NPC routines, combat, magic, dialogue with lip sync, quests, trade and
   crafting.
 - A livelier world: mills turn, banners sway in the wind, and NPCs look at you and blink.
@@ -53,7 +51,7 @@ private.
 - Quick save, quick load and autosaves, and an in-game importer for original saves.
 - Support for all original languages, including mixing audio and text languages.
 - Basic support for controllers (experimental for now).
-- And much more! The [changelog](CHANGELOG.md) lists what each version changed.
+- And much more!
 
 ## Screenshots
 
