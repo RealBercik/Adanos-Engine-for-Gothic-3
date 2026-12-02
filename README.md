@@ -171,7 +171,7 @@ Adanos behaves differently from that game, it is a bug.
 
 ## Shout-outs
 
-- **THQ Nordic**, for Gothic 3, which they own today.
+- **THQ Nordic**.
 - **Piranha Bytes**, for the Gothic series and their underappreciated work on the Genome engine.
 - The **Community Patch team**, whose 1.75 is the version Adanos reproduces.
 - **[g3dit](https://github.com/georgeto/g3dit)** (georgeto),
