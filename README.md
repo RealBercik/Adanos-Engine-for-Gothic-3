@@ -1,4 +1,4 @@
-# <img src="docs/logo.png" alt="Adanos Engine logo" width="48" align="center"> Adanos Engine for Gothic 3
+# <img src="docs/logo.png" alt="Adanos Engine logo" width="96" align="center"> Adanos Engine for Gothic 3
 
 [![Latest release](https://img.shields.io/github/v/release/RealBercik/Adanos-Engine-for-Gothic-3?label=download)](https://github.com/RealBercik/Adanos-Engine-for-Gothic-3/releases/latest)
 [![Nexus Mods](https://img.shields.io/badge/Nexus%20Mods-Adanos-d98f40)](https://www.nexusmods.com/gothic3/mods/120)
