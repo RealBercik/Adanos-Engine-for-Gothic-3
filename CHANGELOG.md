@@ -5,6 +5,42 @@ What changed in each version of Adanos Engine for Gothic 3, newest first. Downlo
 [Nexus Mods](https://www.nexusmods.com/gothic3/mods/120). Versions before 1.0.0 were private test
 builds.
 
+## 1.0.5 (2026-12-03)
+
+### Controls
+
+- The movement keys go by the camera, as in the original: the hero moves the way the keys point from the camera, whatever he faces, and changes direction at once (A to D no longer stops him first).
+- A quick click between two game ticks still swings the weapon.
+
+### Combat
+
+- The hero cries out when he is hurt or knocked over; in an animal's body he gives that animal's cry.
+- NPCs that must not die (story characters) take at most 30 from a melee blow, as in the original.
+- Fire and ice area spells set targets burning and freezing.
+- The staff's magic parade covers the whole front, and resist perks no longer protect the hero in an animal's body.
+- Attack and jump presses held through a stagger act as it ends; clicks made while frozen no longer swing when the hero thaws.
+- Every arena bout starts with the opponent at full health, rematches too.
+
+### Movement
+
+- The hero runs faster downhill and slower uphill; on a slide he plays the sliding pose, turns down the slope and can jump out after a moment. NPCs also slow on steep paths.
+- The hero plays the original's idles: the fidgets standing unarmed, the weapon idles, and the block and sneak idles.
+
+### Items
+
+- Taking, eating and drinking keep their animations on uneven ground or against a wall; before, the item was sometimes taken at once or a drink missed.
+- A right click with the weapons away takes an item off the ground at once, without kneeling. Use still plays the take. (`QuickLoot=false` in Settings.ini turns it off.)
+- An equipped item is split out of its stack, and new items never join a worn one. With the dual-wield perk, two swords of a kind can be worn as a pair.
+- Unique chests hand out their treasure cheapest first, as in the original: the first ones give the Assassin's Dagger, not an end-game weapon.
+
+### Interface
+
+- The inventory, spell book, documents, skills and quest pages keep the compass and the health, endurance and mana bars on screen, as in the original.
+
+### Mods
+
+- A texture mod that puts a flat texture where a cube map is expected (or the reverse) no longer stops the world from loading.
+
 ## 1.0.4 (2026-12-02)
 
 ### Quests
