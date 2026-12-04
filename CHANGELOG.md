@@ -5,6 +5,74 @@ What changed in each version of Adanos Engine for Gothic 3, newest first. Downlo
 [Nexus Mods](https://www.nexusmods.com/gothic3/mods/120). Versions before 1.0.0 were private test
 builds.
 
+## 1.0.6 (2026-12-04)
+
+### Quests
+
+- Nordmar's ancestor altars (the runed pedestals) can be used, so the ancestor stones can be delivered and those quests finished.
+- In Cape Dun, Urkrass paces his warehouse and picks a new spot every few minutes, as in the original, so Seruk's golden goblets can be taken unseen.
+
+### Graphics
+
+- On Windows 10 the game brings its own DirectX 12 runtime (Agility SDK), so shaders build with the modern compiler; before, the first start could spend minutes compiling them the old way.
+
+### Controls
+
+- Two new rows on the Controls page: Mouse Acceleration (Off keeps Windows' pointer acceleration off while the game is in front, and gives it back behind another window, on quitting or after a crash) and Zoom When Running (off keeps the camera's distance and view at any speed).
+- Quick Loot is a row on the Game page (on by default), kept in Adanos' own Settings.ini; a QuickLoot line a mod manager wrote into ge3.ini no longer turns it off.
+- A jump pressed during an action or with a page open no longer fires when it ends.
+
+### Combat
+
+- The hero can walk off a sword swing once its blow has landed, as in the original, instead of standing through the whole recover.
+- The bow's shot plays the original's chain: the hero lowers the bow, reaches for the next arrow and nocks it, and his hand stays empty in between. The crossbow does the same with its bolts.
+- Bows and crossbows aim up and down: drawing, shooting and reloading follow where the hero aims.
+- The bowstring's creak stops when an archer lowers the bow, sheathes, is knocked down or dies mid-draw.
+- The Flame Sword spell plays its own cast, then the sword appearing in his hand.
+- Quick attacks no longer play a recover the original leaves out, and every swing ends in the right pose.
+- No power attacks or parades while swimming; reaching water or a slide, or falling, ends a swing, parade, aim or cast.
+- A blow that knocks a fighter onto the backside first plays the fall with the weapon in hand, then the sit-up, as in the original.
+- Telekinesis and Open Locks focus the item or object they will take (name shown, within 10 m), and the spell goes at it.
+- Getting up from a seat with the attack button no longer also swings; walking to a bench or anvil no longer leaves phantom clicks behind.
+
+### Movement
+
+- Drinking from a barrel, sitting down at a campfire and other uses blend from pose to pose and back to standing instead of snapping at the end.
+- With a torch, bow, crossbow or spell in hand the hero sneaks in that stance's own sneak.
+- Putting the weapons away in the middle of a switch no longer draws the new ones afterwards, and a draw no longer breaks off on a bump in the ground.
+
+### World
+
+- Creatures sleep in their sleep hours, lying down at their spot: shadowbeasts by day, wolves, sabertooths and rippers before dawn, scavengers, boars, bison and rhinos at night. Before, they only stood still.
+- When a group calls for help, its fighters run in from the edge of view with weapons drawn, once; at Cape Dun's liberation the attackers no longer appear right beside the hero.
+
+### Items
+
+- The Al Shedim teleport stone, the Ben Sala teleport spell and the weapon pack are the game's real items, not editor leftovers of the same name.
+
+### Sound
+
+- A new Voice language row on the audio page offers every voice pack in the Data folder, on the title menu too; the pick is kept in Settings.ini and speaks from the next line.
+- Music changes between pieces take the right transition, and a change that cuts into another no longer brings the old piece back to full volume.
+- Minimised in game, the world's sounds fade out as in the game menu.
+- A sound device lost or missing on the title menu is found again.
+- Conversation and NPC voices load on their own channels instead of the music's.
+
+### Interface
+
+- The main menu warns when Gothic 3 is not patch 1.75 (the game still runs).
+
+### Mods
+
+- Orc and creature mods made with the modkit draw right: shadowbeasts, black trolls and orc shaman parts are no longer white, a missing material falls back to its texture, broken normals are rebuilt, and items in a mod's own template folders load with their icons.
+- When a mod replaces one of the game's items, the mod's version wins, with its own mesh and effects.
+- Item icons saved as 32-bit TGA without alpha show instead of drawing invisible.
+
+### Cheats
+
+- Marvin mode's spawn makes any creature of the world (spawn scavenger, spawn bloodfly), not only summons.
+- The Marvin mode on/off notice is in the game's text language.
+
 ## 1.0.5 (2026-12-03)
 
 ### Controls
