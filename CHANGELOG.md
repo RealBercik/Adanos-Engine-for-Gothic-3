@@ -5,6 +5,71 @@ What changed in each version of Adanos Engine for Gothic 3, newest first. Downlo
 [Nexus Mods](https://www.nexusmods.com/gothic3/mods/120). Versions before 1.0.0 were private test
 builds.
 
+## 1.0.7 (2026-12-05)
+
+### Fixes
+
+- Hours of play no longer slow the hero down: after a few hours he moved at 15-30 steps a second while the game still drew at full speed, until a restart.
+- Quitting no longer frees memory the graphics driver may still use; on some AMD cards Quit could stop the whole system.
+- With a second display, the pointer no longer slips over to it in play, on pages or in conversations.
+- A mod whose sectors carry unnamed layers (the Consequences mod) no longer stops new games and loads.
+
+### Quests
+
+- An escort following the hero counts as arrived: bringing an NPC to a place or a person no longer needs a "Wait here!" next to them first.
+- The quest log shows a running kill quest's kills per target ("Warrior 1/1, Scout 2/3"), so the one still missing can be found.
+- Knock-outs by companions and other NPCs count for quests that ask for a defeat.
+- When Ardea's people come back after its liberation, the town turns rebel and the hero's reputation there goes to 100%; Gotha does the same once it is rebuilt. Saves made before this are put right on loading.
+- After a town is freed, the occupiers that flee are gone once out of sight instead of standing frozen for good (no experience for them, as in Community Patch 1.75).
+- Town uprisings: rebels standing ready can no longer be killed by sneaking, a preacher stops his sermon when the fight starts, and a rebel who cannot reach his attack point gives up after a while.
+
+### NPCs
+
+- Traders, workers, sitters and walkers call out to the hero as he comes by, as in the original: Abbas, the water trader by Braga, greets him again.
+- Companions remark on the places they are taken to: Cyrus speaks up at Ortega's cave.
+- Guards at gates and caves hold a halberd or spear at their post, as in the original.
+- An enemy the hero shoots from far away runs at him instead of giving up.
+- Porgan's healing shows its light on the hero.
+
+### Combat
+
+- An attack swings to the side of the foe in focus, or else to the side of the movement key held (W with A or D swings forward), first person too, as in the original.
+- When one kind of arrow or bolt runs out, the hero takes up the next he has; with none left he says so and goes back to his melee weapon.
+- Small creatures (meatbugs, rabbits, snakes, turtles) die at one blow, and companions no longer draw their weapons at every kill of one.
+- The hero's arrows no longer hurt companions in his party.
+- Putting away a sword and shield no longer turns the sword arm out to the side.
+- A picked pocket gives new items and leaves the victim's own things, as in the original.
+
+### Movement
+
+- The hero swims with empty hands: his weapons are put away and a lit torch goes out (it is used up). Quick slots, potions and the weapon key do nothing in the water, and Shift while swimming no longer drains stamina.
+- A jump keeps its pose and the camera until it turns into a fall: the view no longer widens and the weapon no longer swings out on every jump.
+- A torch put away while taking something, at a chest or a lock, is put away once he is up: the torch stance no longer stays on with no fire in caves.
+
+### Graphics
+
+- Hair, beards and fur are cut out cleanly instead of a blended fringe that glowed in caves and at night.
+- Far lights shine the same whichever way the camera looks (Lago from the waterfalls at night), and reach 350 m instead of 250 m.
+- Distant clouds melt into the horizon haze with their bases at varied heights; the straight line a few degrees above the horizon is gone.
+- Turning DLSS Frame Generation on no longer crashes the game when the graphics driver refuses what it needs; frame generation then stays off and the log says why.
+
+### Magic
+
+- In an animal's body the hero is judged as that animal, as in the original: its own kind leaves him be, its hunters go after him, and people treat him as they treat that beast. As an animal he no longer jumps or sneaks, and he walks, runs and sprints at the animal's own pace.
+- Turning back from an animal gives the hero back what he held, not drawn fists.
+
+### Interface
+
+- A double click on a save loads it; on the save page it saves.
+- The trade page names the merchant (liberated traders showed "RebTrader_02").
+- Lago's prison door shows no name, and object names hang over the object's middle instead of a door's hinge.
+- A focus name drawn at the screen's focus slot keeps its colour.
+
+### Cheats
+
+- Enemies finished with Marvin mode's kill or defeat give experience when the hero or his party struck them last, as in the original.
+- Creatures made with spawn, and summoned ones, show their name when targeted, give experience, and leave bodies that can be looted and are kept in saves.
+
 ## 1.0.6 (2026-12-04)
 
 ### Quests
