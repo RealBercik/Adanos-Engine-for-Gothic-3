@@ -5,6 +5,107 @@ What changed in each version of Adanos Engine for Gothic 3, newest first. Downlo
 [Nexus Mods](https://www.nexusmods.com/gothic3/mods/120). Versions before 1.0.0 were private test
 builds.
 
+## 1.1.0 (2026-12-08)
+
+### Highlights
+
+- The hero can eat and drink while walking or running, like with the Update Pack.
+- Better compatibility with the Update Pack, and much better support for large mod collections.
+- A carried torch lights up twice as far, and its flickering flame makes the shadows around you move.
+- Menus, pages and conversations now fade in and out smoothly.
+- Lots of fixes from your reports: quests, companions, the arena, jumping and combat.
+
+### Stability and performance
+
+- If the game froze or crashed right after turning on frame generation (DLSS or FSR), it now starts with frame generation off next time instead of freezing again. It tries again after a game or driver update.
+- The smoke over Vengard no longer tears the picture with FSR.
+- Characters' shadows are cheaper to draw, so busy places run a little smoother.
+- Improved CPU cache use when updating the world's NPCs, which helps most on processors with a smaller L3 cache.
+- When the graphics card hangs, the crash report now shows exactly where it stopped.
+
+### Quests
+
+- The Lurker druid stone, the diary and the other items under the rotten tree roots in the cave behind Ben Sala can now be picked up.
+- The doorway into the lowest rooms of the Mora Sul temple is no longer blocked.
+- The leap of faith by the waterfall near Domenik's farm now teaches Acrobatics. Falling speed is capped like in the original, so long falls also hurt the same as they did there.
+- Companions put on armour you give them straight away, also after loading a save (for example Thorald's Nordmar armour).
+- When an NPC starts a fight with you in a conversation, it stays one-on-one: Elber's mercenaries no longer join in.
+- Arena: pushing your opponent out of the ring no longer wins the bout - only you leaving it counts, like in the original. Another fighter walking out of the arena no longer completes his quest for you, and an opponent who leaves the ring stops fighting.
+- Arena spectators without a seat watch from where they stand, so Wenzel and the lighthouse guard stay at Cape Dun's lighthouse.
+- The fleeing orcs and rebels of a beaten Nordmar camp or town now disappear within seconds instead of running around the valleys.
+
+### NPCs and companions
+
+- NPCs stay put for the whole conversation instead of walking off or going back to work mid-sentence (like Thorek at his anvil).
+- Ingvar no longer gets stuck inside his smithy wall after sleeping, so you can talk to him again.
+- A seated NPC who spots your drawn weapon now stands up properly instead of sliding out of the seat.
+- A companion left behind while you swim waits on the shore and catches up once you are back on land, instead of appearing in the sea. Companion swimming will be added in a later update.
+- Companions fighting behind you no longer teleport back to their home spot when you run on (for example during the battle for the Hammer clan's mine).
+- Trolls waiting behind each other no longer spin on the spot.
+- Orcs and other speakers move their heads naturally when they talk, such as an orc raising his chin proudly.
+- NPCs turn the spit at the barbecue, and waterpipes move along with their smokers. The hero picks up and puts down the waterpipe's hose too.
+
+### Combat
+
+- Once you have the sword master perk, normal swings stagger weaker enemies instead of knocking them to the ground; power attacks still knock them down. This follows the Update Pack's fix.
+- Enemies no longer treat every small stagger as a big one, so they follow up with knock-down power attacks less often.
+- After you beat an enemy, the targeting moves to the next one straight away.
+- Inside your own Mist spell you are safe from archers and mages outside it.
+- Wolves and other animals dodge to the side in quick bursts instead of slowly circling you. Minecrawlers block with their claws raised.
+- Sword and shield (or a torch or staff alongside a weapon) are drawn and put away together.
+- A bloodfly sting can poison you even when your armour stops the damage, like in the original.
+- Drawing a bow or crossbow no longer makes a sword sound.
+
+### Movement and actions
+
+- Jumping looks right again: no more frozen pose in mid-air, and the camera no longer zooms out when you jump or fall.
+- Drawing a weapon, eating, drinking or using a quick slot in mid-air now happens when you land, with the proper animation. You can no longer heal instantly mid-jump.
+- Using an item while knocked down waits until you are back on your feet.
+- Quick slots and potions can't be used while sneaking or blocking, like in the original.
+- Picking a lock is quicker, like in the original: a chest opens about 1.5 seconds sooner.
+- The hero gestures while talking with a torch in his hand.
+- Lecterns and stone tablets can be read straight away.
+
+### Items and loot
+
+- Reloading a save now rerolls the loot in unopened chests and traders' random stock, like in the original. Before, they always came out the same.
+- Fire, poison and explosive arrows you make yourself now stack with the ones you buy. Existing saves merge the two stacks when loaded.
+- A chest standing just outside a hut's private room can be opened even with villagers around.
+- When digging up a treasure, the hero says whether he found something, as the Update Pack does.
+- Magic potions are drunk first and then cast, so their effect shows properly.
+
+### Interface
+
+- Switching between the inventory, skills, spells, log and map crossfades smoothly while the page bar stays in place.
+- Picking a conversation topic with a number key no longer also uses that quick slot.
+- Road signs show the name of the place they point to.
+- The name of a seated NPC now appears above them, not where they were standing.
+
+### Graphics
+
+- With ray-traced lighting or path tracing, characters are lit smoothly instead of looking blotchy.
+- Moving objects such as flying arrows, tumbling items and debris no longer leave a smeared trail with anti-aliasing or upscaling on.
+
+### Physics
+
+- Dead bodies no longer fall through the ground after a long fall, and animals killed on a slope lie on it instead of sinking into it.
+
+### Update Pack
+
+- The Update Pack's interface art now shows: its loading screen, with the loading pictures inside its frame, and the town icons on the world map.
+- The journal looks right with the Update Pack installed. The Update Pack's extra traders and teachers tabs are left out for now.
+- The Update Pack's new sounds play.
+- With the Update Pack, hits show its blood and spark effects, matched to the weapon and to what is hit.
+
+### Mods
+
+- Large mod collections work much better: mods that repeat objects or NPC IDs no longer lose whole parts of the world or break saving, uncompressed mod textures (such as World Texture Mix) load, and the harbour and monastery materials ported from Gothic 2 display correctly.
+
+### Marvin mode (cheats)
+
+- New watch command: puts the camera on an NPC. New ai command: shows what an NPC is currently doing.
+- Typing "marvin" now works however fast you type it.
+
 ## 1.0.7 (2026-12-05)
 
 ### Fixes
