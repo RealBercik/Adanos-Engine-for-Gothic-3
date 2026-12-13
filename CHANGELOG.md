@@ -5,6 +5,84 @@ What changed in each version of Adanos Engine for Gothic 3, newest first. Downlo
 [Nexus Mods](https://www.nexusmods.com/gothic3/mods/120). Versions before 1.0.0 were private test
 builds.
 
+## 1.2.0 (2026-12-13)
+
+### Highlights
+
+- Initial support for the Content Pack, the Quest Pack and LTM. Mod objects have collision, mod creatures load and animate, and mod textures, interface art, spells and teleport stones work.
+- Textures are streamed: each texture loads at the detail its distance needs, within your graphics card's memory. This helps cards with less video memory and large texture mods.
+- New Texture Quality option in Options > Graphics > Detail (Low to Ultra, default Ultra).
+- Number of changes under the hood which didn't make it to 1.0. They lay foundations for future new modding support. More information coming soon!
+- About 400 MB less system memory used, and slightly faster GPU frame times.
+- Added Traditional Chinese. Text now displays and wraps correctly. The engine's menus are translated into Chinese, Czech and Hungarian.
+- Lock Target now locks the enemy you are looking at. New Lock Range option on the Controls page (default 15 m).
+
+### Quests
+
+- Bram and other hunters and guides return to their routine when their quest ends.
+- An NPC set on fire and then knocked out no longer dies without counting as a kill. This could block Gelford's patrol quests at Reddock.
+- The emaciated slave can be handed in at Lago's mine.
+- Bram's book on arrows teaches Make Sharp Arrows.
+- The diary shows NPC names instead of internal IDs.
+
+### Combat
+
+- Arrows and bolts can kill any NPC, as in the original.
+- Blocking starts as fast as in the original. Fist and animal hits land at the original timing.
+- Enemies standing next to friendly or neutral NPCs can be targeted.
+- Frozen NPCs and the hero thaw when hit or knocked down.
+- NPCs killed by your poison count as your kills. Knocking out a poisoned NPC ends the poison.
+- Changing arrows from a quick slot with the bow drawn nocks the new arrows.
+- NPCs killed by a melee hit fall in the direction of the swing.
+
+### Movement and actions
+
+- Direction can be changed instantly in mid-air, as in the original.
+- Jumping with a weapon drawn plays the normal jump instead of one that looks like an attack, as in the original.
+- Mouse wheel zoom-in now eases in, like zoom-out.
+- You walk to a shrine statue and kneel before praying. After choosing a god, other gods' shrines refuse you.
+- The torch is put away automatically to pray or lift a millstone. You can eat and drink while holding a torch.
+- The hero stands on the floor at all ore veins. With Quick Loot on, right click mines a vein instantly.
+- The lowest rooms of the Adanos temple west of Ben Sala can be reached.
+
+### NPCs
+
+- NPCs with the same name, such as the two rebel traders, keep separate trade and dialogue states.
+- Creatures in caves no longer detect you on the ground above.
+- NPC idle fidgets happen as often as in the original, with fewer sneezes.
+- NPCs no longer talk over their own lines.
+- Companions no longer draw weapons when you hold a teleport stone.
+
+### Items
+
+- Theft counts as in the original: one per stack taken from a chest. Looting bodies is not theft.
+- Armour, helmets, amulets and rings can be equipped from quick slots.
+- Forged weapons show their reduced strength requirement.
+- Trophies can be taken from bodies killed before you learned the perk.
+- Small items next to tables and statues are easier to focus.
+
+### Interface
+
+- Dialogue lines are skipped with right click, Enter, F or the controller, no longer with left click.
+- Only one dialogue topic is highlighted at a time.
+- The subtitle bar fades in and out.
+- Missing DLSS or XeSS files are shown in red on the graphics page, with install instructions.
+
+### Graphics
+
+- Wet ground in rain is no longer too dark.
+- Torches at night no longer produce light shafts.
+
+### Setup
+
+- `Install-Extras.cmd` installs FFmpeg, DLSS and XeSS in one go without asking about each one. New Install-Extras scripts for macOS and Linux.
+
+### Stability
+
+- Fixed a crash during loading when the graphics driver was not running.
+- If DLSS frame generation freezes the game, it is disabled on the next start.
+- A game freeze now writes a dump file to the log folder.
+
 ## 1.1.0 (2026-12-08)
 
 ### Highlights
