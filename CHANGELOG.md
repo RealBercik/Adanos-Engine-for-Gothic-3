@@ -5,6 +5,53 @@ What changed in each version of Adanos Engine for Gothic 3, newest first. Downlo
 [Nexus Mods](https://www.nexusmods.com/gothic3/mods/120). Versions before 1.0.0 were private test
 builds.
 
+## 1.2.1 (2026-12-14)
+
+### Security note
+
+- Scammers have been posting on GitHub Issues asking people to run scripts in PowerShell. Never do this! I will never ask you to run anything in the command line, and you should not run scripts from other people. I am sad to spend time moderating these pages instead of working on the game, so please watch out for these people.
+
+### Highlights
+
+- Fixed a nasty game freeze with DLSS Frame Generation. I don't have an NVIDIA GPU to test with at the moment, so please report any problems and send your logs on GitHub.
+- TAA ghosting, especially in the dark, has been an issue since day one. It is now much improved.
+
+### Quests
+
+- If you kill Fabio without picking his pocket, his body now has the key to Vatras' cell, so you can still free Vatras. This also works in saves where he is already dead.
+- Lago's Nomads further away from the fight now run to join it.
+
+### Graphics
+
+- Textures no longer turn blurry after teleporting or sleeping on graphics cards with 4 GB of video memory.
+- Spider webs in caves and temples no longer glow.
+- The hanged man near Gotha no longer swings through the road sign nailed to him.
+
+### Stability
+
+- Possible fix for clicks not working after Alt+Tab when Windows shows the game as "not responding". If it still happens, please send your viewer.log: it now records more about the problem.
+
+### Combat
+
+- Fist blows only hit the character you actually touch.
+- The bow crosshair is centred again, on where the arrow goes.
+
+### Movement and actions
+
+- You can sit on thrones.
+- Your torch is put away before you sit down, sleep, use a campfire or work at a station.
+- Once you choose an object to use, nothing else takes the focus on the way.
+- NPCs at a campfire are easier to focus than the campfire.
+- Shrines and millstones no longer stay unusable for a few seconds if you walk away before using them.
+
+### Interface
+
+- The documents page shows its tabs in the original order and remembers the last map you opened.
+
+### Mods
+
+- Mods that change templates now also change the objects and creatures already placed in the world.
+
 ## 1.2.0 (2026-12-13)
 
 ### Highlights
