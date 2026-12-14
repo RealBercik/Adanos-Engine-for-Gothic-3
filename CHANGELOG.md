@@ -75,7 +75,7 @@ builds.
 
 ### Setup
 
-- `Install-Extras.cmd` installs FFmpeg, DLSS and XeSS in one go without asking about each one. New Install-Extras scripts for macOS and Linux.
+- `Install-Extras.cmd` installs FFmpeg, DLSS and XeSS in one go without asking about each one. New Install-Extras scripts for macOS and Linux. Credit for the scripts VolyFnap!
 
 ### Stability
 
