@@ -5,6 +5,13 @@ What changed in each version of Adanos Engine for Gothic 3, newest first. Downlo
 [Nexus Mods](https://www.nexusmods.com/gothic3/mods/120). Versions before 1.0.0 were private test
 builds.
 
+## 1.2.2 (2026-12-14)
+
+### Fixes
+
+- Praying at a shrine offers the god's lessons again.
+- The torch no longer disappears from the hero's hand while he carries a two-handed weapon on his back.
+
 ## 1.2.1 (2026-12-14)
 
 ### Security note
