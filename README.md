@@ -2,6 +2,7 @@
 
 [![Latest release](https://img.shields.io/github/v/release/RealBercik/Adanos-Engine-for-Gothic-3?label=download)](https://github.com/RealBercik/Adanos-Engine-for-Gothic-3/releases/latest)
 [![Nexus Mods](https://img.shields.io/badge/Nexus%20Mods-Adanos-d98f40)](https://www.nexusmods.com/gothic3/mods/120)
+[![Discord](https://img.shields.io/badge/Discord-join-5865f2?logo=discord&logoColor=white)](https://discord.gg/3W8JzpNjva)
 ![Platform: Windows x64](https://img.shields.io/badge/platform-Windows%20x64-0078d4)
 ![Direct3D 12](https://img.shields.io/badge/graphics-Direct3D%2012-107c10)
 
@@ -22,7 +23,8 @@ Adanos drops its legacy limitations entirely.
 As this is the first public release, please [report](#reporting-a-bug) any bugs, missing content
 or unexpected behaviour.
 
-This repository holds the releases, the changelog and bug reports.
+This repository holds the releases, the changelog and bug reports. For help and chat, join the
+[Adanos Discord](https://discord.gg/3W8JzpNjva).
 
 ## Contents
 
@@ -153,9 +155,8 @@ on to mods. I have a few ideas in mind, and anything is possible.
 
 ## Reporting a bug
 
-[Open an issue](https://github.com/RealBercik/Adanos-Engine-for-Gothic-3/issues/new/choose) here,
-or use the [Bugs tab on Nexus Mods](https://www.nexusmods.com/gothic3/mods/120?tab=bugs).
-Please include:
+[Open an issue](https://github.com/RealBercik/Adanos-Engine-for-Gothic-3/issues/new/choose) here.
+Bug reports are tracked only here, not on Discord or Nexus Mods. Please include:
 
 - **The version**, shown in the bottom-right corner of the main menu.
 - **The log**, `%LOCALAPPDATA%\Adanos\Logs\viewer.log` (paste `%LOCALAPPDATA%\Adanos\Logs` into
