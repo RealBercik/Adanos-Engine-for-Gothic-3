@@ -5,6 +5,84 @@ What changed in each version of Adanos Engine for Gothic 3, newest first. Downlo
 [Nexus Mods](https://www.nexusmods.com/gothic3/mods/120). Versions before 1.0.0 were private test
 builds.
 
+## 1.3.0 (2026-12-17) - Last Update of the Year
+
+Today's 1.3 release is the final update for the year. It's been just over two weeks since 1.0 launched on December 1st, and what a ride it has been: 12 updates, over 150 closed GitHub issues, and countless other fixes caught by testers, friends, and myself. Seeing download numbers climb, watching full vanilla runs roll credits, and seeing players run 50+ mod stacks for hours has been incredible. Huge thanks to everyone who sent logs, saves, and screenshots. The community support has been unreal, and most of these fixes wouldn't have happened without you.
+
+Between 1.0 and 1.3, the focus was making the entire game solid and fun from start to finish. I cleared out notorious quest blockers, improved combat timing and feel, and brought NPC behaviour closer to the original. I also added eating and drinking on the move, smoother menus, Traditional Chinese support, and texture streaming for lower-VRAM cards, alongside Update Pack compatibility and initial support for Content Pack, Quest Pack, and LTM.
+
+1.3 caps off the year with a major visual and animation upgrade, adding 3D parallax depth with a new Surface Detail option, improved reflections on metal, water, and wet ground, much better eyes, joints, and foot placement on slopes, and overhauled weather effects.
+
+The response from both players and the media has been overwhelming and beyond anything I imagined. Thank you for all the bug reports, suggestions, videos, and streams. After more than three months of non-stop work, I'm taking a well-earned break and will be back next year. I won't spoil the details just yet, but the plans for 2027 are super exciting and will push the Gothic 3 platform to whole new levels.
+
+Have an amazing Christmas break, and see you in 2027!
+
+### Highlights
+
+- Better forest performance: Trees render about 3x faster, giving you more FPS in dense woods.
+- New Parallax Offset option: Bricks, cracks, and bumps look 3D up close with their own shadows. Set to High by default in Options > Graphics, lower or disable it if you need more speed.
+- Improved reflections: Metal, water, and wet ground now reflect the actual world around them, not just the sky (requires Light probes and a ray-tracing GPU).
+- More natural character movement: Added dual-quaternion skinning. Elbows, wrists, and shoulders no longer look pinched or twisted when they bend.
+- Improved eye rendering: Eyes are wet, shiny, and catch the light from the sun and torches.
+- Better foot placement: The hero's feet now plant properly on slopes and rock edges instead of floating in the air.
+- Improved fog: Torches, campfires, and lit windows have a soft glow in the fog. Houses no longer fill with grey fog during storms and stay dark inside on foggy days.
+- Overhauled sandstorms: Dust has depth, rolls with the wind, and thickens in gusts. Sand blows off the dunes, and the sun shows as a pale disc through it.
+- Overhauled snowstorms: Storms gust and whiten out, snow blows across the ground and off ridges, and you can see your breath in the cold of Nordmar.
+- Shorter rain showers: Rain lasts a few hours instead of days (like the original game) and waits for clouds before starting.
+
+### Graphics
+
+- Crystals glow softer with a paler colour, a slow shimmer, and small sparkles as you walk past.
+- Sunlight shining through glass windows now casts the window's pattern and colour onto the floor instead of a plain white patch.
+- Puddles and the sea sparkle brighter in the sun.
+- Water in caves is no longer bright blue in the dark.
+- Ray-traced lighting and reflections now show the ground's real colours.
+- Fixed mountainsides glowing in morning fog while in shadow.
+- Fixed black patches on tree trunks when Light probes are enabled.
+- Fixed the screen going black in thick fog in certain areas.
+- Fixed dark dots appearing around leaves in bright fog.
+- Fixed fires inside huts lighting up the fog outside.
+
+### Combat
+
+- Two-handed weapons, staffs, and halberds can now do heavy blows while blocking.
+- In melee, looking at another enemy now switches your target to them.
+- Dual-wielding power attacks now hit with both blades.
+- Releasing a dual-wielding power attack early spins a quick whirl, just like the original game.
+- When the hero is tired, a whirl becomes a normal attack, like the original game.
+- Quickly tapping a power spell always casts the normal version, even right after a previous cast.
+- Guards now fight with their halberds, and NPCs with crossbows actually shoot bolts.
+- With the Assassin perk, the sneak stab works on friendly NPCs again.
+- Companions hit harder: like the hero, they deal their weapon's damage plus half their strength.
+- Arrows, bolts, and spells no longer stop in mid-air next to campfires.
+
+### World
+
+- At the start of a new game, Diego, Gorn, and Milten are in the fight instead of sitting at the campfire.
+- NPCs who lead you somewhere now stick to the roads (like the original game). For example, Rufus no longer cuts straight across the hills from Montera to Okara.
+- Guards finish talking before attacking when they refuse your excuse or bribe.
+- Orcs no longer get up from behind their beds.
+- Guards keep their halberds in hand while talking to you.
+- NPCs now tell you to stop your magic when you hold a spell, instead of telling you to put your weapon away.
+- The hero puts the teleport stone away after teleporting.
+- When putting his staff away, the hero keeps it in his left hand, and no longer moves it to his back first when switching hands. This still needs visual improvement.
+
+### Interface
+
+- Settings pages now scroll when their options don't fit on screen.
+- The Feedback Effect option (the low-health screen effect) moved to the Game page.
+
+### Other
+
+- Fixed fight music getting stuck with Marvin mode on after opening the map while sprinting.
+
+### Mods
+
+- Fixed a mod with a missing model file crashing the game before the menu.
+- Fixed NPCs from some mods not appearing due to minor file errors.
+- Fixed some mod characters (such as pirates) not showing up.
+- Fixed some LTM characters having their heads upside down under their feet.
+
 ## 1.2.2 (2026-12-14)
 
 ### Fixes
