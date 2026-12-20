@@ -5,6 +5,26 @@ What changed in each version of Adanos Engine for Gothic 3, newest first. Downlo
 [Nexus Mods](https://www.nexusmods.com/gothic3/mods/120). Versions before 1.0.0 were private test
 builds.
 
+## 1.3.1 (2026-12-20) - NVIDIA Update
+
+Small holiday update. I got my hands on an RTX 50 series card over the break, so I finally had the chance to test DLSS and the other NVIDIA features myself. I found a few problems and fixed them. Enjoy, and see you in 2027! 🙂
+
+### NVIDIA
+
+- Added DLSS Ray Reconstruction for RTX cards. With path tracing or ray-traced lighting on, the image is cleaner and flickers less. It shows up in Options > Ray Tracing once DLSS is your upscaler.
+- NVIDIA Reflex is now on whenever you use DLSS, so the controls feel more responsive.
+- DLSS Frame Generation runs a bit lighter.
+- Fixed a crash, or Frame Generation refusing to start, when you turn DLSS Frame Generation on during play.
+- Fixed rare lighting glitches that could get stuck on screen.
+- The performance overlay now shows the right CPU time.
+
+### Fixes
+
+- Fixed a crash in big fights, like the battle for Montera.
+- Enemies no longer disappear during town fights.
+- NPCs no longer vanish after a fight during a town revolution.
+- The crash log is no longer lost when you restart the game after a crash.
+
 ## 1.3.0 (2026-12-17) - Last Update of the Year
 
 Today's 1.3 release is the final update for the year. It's been just over two weeks since 1.0 launched on December 1st, and what a ride it has been: 12 updates, over 150 closed GitHub issues, and countless other fixes caught by testers, friends, and myself. Seeing download numbers climb, watching full vanilla runs roll credits, and seeing players run 50+ mod stacks for hours has been incredible. Huge thanks to everyone who sent logs, saves, and screenshots. The community support has been unreal, and most of these fixes wouldn't have happened without you.
