@@ -1,0 +1,94 @@
+name: Remove malware comments
+
+on:
+  issue_comment:            # issue comments and PR conversation comments
+    types: [created, edited]
+
+permissions:
+  issues: write
+  pull-requests: write
+
+jobs:
+  moderate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    if: ${{ !contains(fromJSON('["OWNER","MEMBER","COLLABORATOR"]'), github.event.comment.author_association) }}
+    steps:
+      - uses: actions/github-script@v9
+        env:
+          DRY_RUN: "true"   # "true" = only log what would happen
+        with:
+          script: |
+            const comment = context.payload.comment;
+            const body = (comment.body || '').slice(0, 70000);
+
+            // --- Undo common obfuscation ---
+            const cp = (n) => (n > 0 && n <= 0x10ffff ? String.fromCodePoint(n) : '');
+            const clean = body
+              .replace(/&#x([0-9a-f]{1,6});/gi, (_, h) => cp(parseInt(h, 16)))
+              .replace(/&#(\d{1,7});/g, (_, d) => cp(Number(d)))
+              .replace(/&plus;/gi, '+').replace(/&nbsp;/gi, ' ').replace(/&vert;/gi, '|')
+              .replace(/<!--[\s\S]*?-->/g, '')
+              .replace(/<\/?[a-z][^<>:]*>/gi, '')
+              .normalize('NFKC')
+              .replace(/\p{Cf}/gu, '')
+              .replace(/\u2795/g, '+')
+              .replace(/[\u2010-\u2015\u2212]/g, '-')
+              .replace(/[`*_~^\\]/g, '')
+              .toLowerCase();
+
+            // Cyrillic/Greek lookalikes -> Latin (used for the command rules only)
+            const from = 'авеѕіјкмнорстухԁһԝαεικνορτυχ';
+            const to   = 'abesijkmhopctyxdhwaeikvoptux';
+            const map = new Map([...from].map((c, i) => [c, to[i]]));
+            const latin = [...clean].map((c) => map.get(c) ?? c).join('');
+
+            // --- Signals ---
+            const shortcut = /(?:\bwin(?:dows)?(?:[\s-]*(?:key|logo))?|⊞)[\]\s]*(?:\+|-|plus|and|и|oraz|i)[\[\s]*[xr](?![a-z0-9])/u.test(latin);
+            const shell = /powershell|\bpwsh\b|\bcmd(?:\.exe)?\b|\bterminal\b|command prompt/.test(latin)
+              || /терминал|командн\S* строк/u.test(clean);
+            const paste = /\bpaste|\bcopy\b|\b(?:run|execute|enter|type) (?:this|the following|the command)|ctrl\s*\+\s*v|wklej|skopiuj|uruchom/.test(latin)
+              || /встав|скопир|выполн|запуст|введи/u.test(clean);
+
+            const fetches = /\b(?:irm|iwr|invoke-restmethod|invoke-webrequest|curl|wget|start-bitstransfer)\b|downloadstring|downloadfile|net\.webclient/;
+            const executes = /\biex\b|invoke-expression|\[scriptblock\]::create/;
+            const droppers = /\bmshta(?:\.exe)?\s+["']?(?:https?:|javascript:|vbscript:)|\bcertutil(?:\.exe)?\b.{0,80}-urlcache|\bbitsadmin(?:\.exe)?\b.{0,80}\/transfer|(?:powershell|pwsh)(?:\.exe)?\b.{0,120}\s-e(?:c|nc[a-z]*)?\s+["']?[a-z0-9+\/=]{16,}/;
+            const isDropper = (t) => (fetches.test(t) && executes.test(t)) || droppers.test(t);
+
+            const encoded = (body.match(/[A-Za-z0-9+\/]{40,}={0,2}/g) || []).slice(0, 50).some((b) => {
+              const buf = Buffer.from(b, 'base64');
+              return ['utf8', 'utf16le'].some((e) => isDropper(buf.toString(e).toLowerCase()));
+            });
+
+            const outsideDownload = [...clean.matchAll(/https?:\/\/([^\s\/?#)"'<>]+)([^\s?#)"'<>]*)/g)].some(([, host, path]) =>
+              /\.(?:zip|rar|7z|exe|msi|bat|cmd|ps1|vbs|scr|iso)$/.test(path)
+              && !/^(?:[a-z0-9-]+\.)*(?:github\.com|githubusercontent\.com)$/.test(host));
+
+            // --- Decision ---
+            let action = null, reason = '';
+            if (isDropper(latin)) [action, reason] = ['delete', 'download-and-run command'];
+            else if (encoded) [action, reason] = ['delete', 'encoded download-and-run command'];
+            else if (shortcut && shell && paste) [action, reason] = ['delete', 'open-a-shell-and-paste instructions'];
+            else if (shortcut) [action, reason] = ['hide', 'Win+X / Win+R shortcut'];
+            else if (executes.test(latin) || /\b(?:irm|iwr)\b/.test(latin)) [action, reason] = ['hide', 'PowerShell download/execute command'];
+            else if (shell && paste && fetches.test(latin)) [action, reason] = ['hide', 'asks reader to paste a download command into a shell'];
+            else if (shell && /```|~~~/.test(body) && (fetches.test(latin) || /\bsaps\b|start-process/.test(latin))) [action, reason] = ['hide', 'shell plus a download/launch command in a code block'];
+            else if (outsideDownload) [action, reason] = ['hide', 'direct link to a program or archive outside GitHub'];
+            else if (/powershell|\bpwsh\b/.test(latin) && paste) [action, reason] = ['hide', 'asks reader to paste into PowerShell'];
+
+            if (!action) { core.info('No match.'); return; }
+            core.notice(`${action}: comment ${comment.id} by ${comment.user?.login} (${reason})`);
+            if (process.env.DRY_RUN === 'true') return;
+
+            if (action === 'delete') {
+              try {
+                await github.rest.issues.deleteComment({ ...context.repo, comment_id: comment.id });
+              } catch (e) {
+                if (e.status !== 404) throw e;   // already gone
+              }
+            } else {
+              await github.graphql(
+                `mutation($id: ID!) {
+                  minimizeComment(input: { subjectId: $id, classifier: SPAM }) { clientMutationId }
+                }`, { id: comment.node_id });
+            }
