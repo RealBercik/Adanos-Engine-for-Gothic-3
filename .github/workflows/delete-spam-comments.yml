@@ -16,7 +16,7 @@ jobs:
     steps:
       - uses: actions/github-script@v9
         env:
-          DRY_RUN: "true"   # "true" = only log what would happen
+          DRY_RUN: "false"   # "true" = only log what would happen
         with:
           script: |
             const comment = context.payload.comment;
